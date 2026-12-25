@@ -1,4 +1,4 @@
-# trv16_frame_by_frame  
+# TRV16 FRAME BY FRAME  
 This project uses the Elmo TRV 16mm projector and an RPI HQ camera for film scanning.  
 The film and camera run at 24 FPS and are very closely synchronized.  
 The resulting video is very qood quality with 1440x1080 resolution and no flicker.  
@@ -23,7 +23,7 @@ possibly solve dby using a cheap external HDMI recorder with the sosund input, s
 https://www.amazon.com/gp/product/B08LPSG8CY
 The ghost free vieoe then can be combined with the HMI recorded video and sound and the 
 HDMI video can be deleted rersulting in clean video and audio.
-Check the enclosed mannuala for more details.
+Check the enclosed mannual for more details.
 
 
 
